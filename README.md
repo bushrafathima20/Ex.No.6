@@ -498,7 +498,3 @@ Python, C, and Java programs for IoT sensor data processing were successfully ge
 The programs were debugged, optimized, analyzed for complexity, and tested using AI-generated prompts. The outputs of multiple AI tools were compared, and AI-assisted programming was compared with manual coding.
 
 Thus, the experiment successfully demonstrated the use of effective AI prompting throughout the programming and debugging workflow.
-
-## CONCLUSION
-
-AI tools can assist programmers throughout the software development process, from code generation to debugging and testing. However, AI-generated code should not be accepted without verification.
